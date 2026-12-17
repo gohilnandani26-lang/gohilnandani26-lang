@@ -1,54 +1,59 @@
-👋 Hi, I'm nandani gohil
-🎓 TYBCA Student 
+# 👋 Hi, I'm nandani gohil
+
+### 🎓 TYBCA Student | 💻 Aspiring Full Stack Developer
 
 Welcome to my GitHub profile! 👋
+
 I'm a Third Year BCA student passionate about programming, web development, and exploring new technologies. I love learning new skills and building creative projects.
 
-🚀 About Me
-🎓 Currently pursuing TYBCA (Bachelor of Computer Applications).
-💻 Interested in Web Development and Software Development.
-🌱 Learning and exploring new technologies.
-🔭 Working on improving my coding and development skills.
-🎯 Goal: To become a professional Full Stack Developer.
-🤝 Open to learning, collaboration, and new opportunities.
-💻 Technical Skills
+## 🚀 About Me
 
-Programming Languages:
-C
-C++
-Java
-Python
-PHP
+- 🎓 Currently pursuing TYBCA (Bachelor of Computer Applications).
+- 💻 Interested in Web Development and Software Development.
+- 🌱 Learning and exploring new technologies.
+- 🔭 Working on improving my coding and development skills.
+- 🎯 Goal: To become a professional Full Stack Developer.
+- 🤝 Open to learning, collaboration, and new opportunities.
 
-Frontend Development:
-HTML
-CSS
-JavaScript
-React.js
+## 💻 Technical Skills
 
-Backend Development:
-PHP
+### Programming Languages
+- C
+- C++
+- Java
+- Python
+- PHP
 
-Database:
-MongoDB
-SQL
-MySQL
+### Frontend Development
+- HTML
+- CSS
+- JavaScript
+- React.js
 
-Tools & Technologies:
-Git
-GitHub
-VS Code
+### Backend Development
+- PHP
 
-📂 My Projects
-🚀 Explore my GitHub repositories to see my projects.
-💡 Interested in building creative and useful applications.
-🌱 Always learning and improving my development skills.
+### Database
+- MongoDB
+- SQL
+- MySQL
 
-✨ A Little More About Me
-💡 I love solving programming problems.
-📚 I enjoy learning new technologies.
-💻 I love building websites and applications.
-🚀 Believe in continuous learning and growth.
+### Tools & Technologies
+- Git
+- GitHub
+- VS Code
 
-⭐ Thanks for visiting my profile!
-"Code. Learn. Build. Repeat." 🚀
+## 📂 My Projects
+- 🚀 Explore my GitHub repositories to see my projects.
+- 💡 Interested in building creative and useful applications.
+- 🌱 Always learning and improving my development skills.
+
+## ✨ A Little More About Me
+- 💡 I love solving programming problems.
+- 📚 I enjoy learning new technologies.
+- 💻 I love building websites and applications.
+- 🚀 Believe in continuous learning and growth.
+
+---
+### ⭐ Thanks for visiting my profile!
+**"Code. Learn. Build. Repeat."** 🚀
