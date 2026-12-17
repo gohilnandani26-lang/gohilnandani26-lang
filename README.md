@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm nandani gohil
 
 ### 🎓 TYBCA Student | 💻 Aspiring Full Stack Developer
@@ -11,49 +12,50 @@ I'm a Third Year BCA student passionate about programming, web development, and 
 - 🎓 Currently pursuing TYBCA (Bachelor of Computer Applications).
 - 💻 Interested in Web Development and Software Development.
 - 🌱 Learning and exploring new technologies.
-- 🔭 Working on improving my coding and development skills.
+- 🔭 Improving my coding and development skills.
 - 🎯 Goal: To become a professional Full Stack Developer.
-- 🤝 Open to learning, collaboration, and new opportunities.
+- 🤝 Open to learning and collaboration.
 
 ## 💻 Technical Skills
 
-### Programming Languages
-- C
-- C++
-- Java
-- Python
-- PHP
+### 👨‍💻 Programming Languages
 
-### Frontend Development
-- HTML
-- CSS
-- JavaScript
-- React.js
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,php" />
+</p>
 
-### Backend Development
-- PHP
+### 🎨 Frontend Development
 
-### Database
-- MongoDB
-- SQL
-- MySQL
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-### Tools & Technologies
-- Git
-- GitHub
-- VS Code
+### ⚙️ Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php" />
+</p>
+
+### 🗄️ Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+**Also familiar with:** SQL
+
+### 🛠️ Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ## 📂 My Projects
-- 🚀 Explore my GitHub repositories to see my projects.
+- 🚀 Explore my GitHub repositories.
 - 💡 Interested in building creative and useful applications.
 - 🌱 Always learning and improving my development skills.
 
-## ✨ A Little More About Me
-- 💡 I love solving programming problems.
-- 📚 I enjoy learning new technologies.
-- 💻 I love building websites and applications.
-- 🚀 Believe in continuous learning and growth.
-
 ---
+
 ### ⭐ Thanks for visiting my profile!
 **"Code. Learn. Build. Repeat."** 🚀
